@@ -1,0 +1,6 @@
+[
+  { "name": "01-kickoff.jpg", "query": "?shot=start&seed=1" },
+  { "name": "02-through-ball.jpg", "query": "?shot=pass&seed=1" },
+  { "name": "03-golden-shot.jpg", "query": "?shot=shot&seed=1" },
+  { "name": "04-full-time.jpg", "query": "?shot=end&seed=1" }
+]
